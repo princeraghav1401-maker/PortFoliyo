@@ -1,0 +1,15 @@
+export const skills = [
+    "JAVA",
+    "SPRING BOOT",
+    "MySQL",
+    "ORACLE",
+    "HTML5",
+    "CSS3",
+    "BOOTSTRAP",
+    "TALWIND CSS",
+    "JavaScript",
+    "React",
+    "Git",
+    "Responsive Design",
+    "REST API",
+];
