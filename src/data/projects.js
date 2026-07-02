@@ -1,4 +1,5 @@
 import skribbleImg from "../assets/skribble.png";
+import rivoraimage from "../assets/rivoraimage.png";
 
 export const projects = [
     {
@@ -31,5 +32,14 @@ export const projects = [
         image: skribbleImg,
         github: "https://github.com/princeraghav1401-maker/skribbl-clone",
         live: "https://skribbl-clone-snowy.vercel.app/",
+    },
+    {
+        title: "RIVORA_FRONTEND",
+        description:
+             "Developed a modern, responsive e- commerce frontend using React, focused on delivering a smooth and engaging shopping experience.Features include dynamic product listings, reusable UI components, responsive design, intuitive navigation, and optimized performance for a seamless user experience across desktop and mobile devices.",
+        tech: ["React", "VITE","Java Script","Framer Motion", "Talwind CSS",],
+        image: rivoraimage,
+        github: "https://github.com/princeraghav1401-maker/Rivora_Frontend",
+        live: "https://rivora-frontend-zhfw.vercel.app/",
     },
 ];
